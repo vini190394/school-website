@@ -1,0 +1,17 @@
+# Node.js/Fastify backend ignores
+/backend/node_modules
+/backend/npm-debug.log*
+
+# Flutter frontend ignores
+.dart_tool/
+.idea/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.vscode
+/frontend/.android/
+/frontend/.ios/
+/frontend/build/
+/frontend/ios/Flutter/Generated.xcconfig
+/frontend/android/.gradle/
+/frontend/android/local.properties
